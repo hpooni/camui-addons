@@ -14,12 +14,8 @@ ingress: true
 ingress_port: 8099
 panel_icon: mdi:cctv
 panel_title: Home Cameras
-panel_icon: mdi:cctv
-panel_title: Home Cameras
 panel_admin: false
-panel_icon: mdi:cctv
-panel_title: Home Cameras
-panel_admin: false
+# show the app in the sidebar as well as at /<repo>_<slug>
 ingress_panel: true
 host_network: false
 options:
