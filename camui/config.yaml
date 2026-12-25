@@ -1,5 +1,5 @@
 name: Home Cameras
-version: "1.3.61"
+version: "1.3.62"
 slug: camui
 description: Camera wall, 7-day moments feed and clip sharing for Frigate NVR
 url: https://github.com/hpooni/camui-addons
