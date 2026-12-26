@@ -21,6 +21,7 @@ host_network: false
 options:
   frigate_username: ""
   frigate_password: ""
+  frigate_insecure_tls: false
   go2rtc_url: ""
   live_video: true
   secure_url: ""
@@ -29,6 +30,7 @@ schema:
   frigate_url: str            # required: http://<frigate-host>:8971 (the UI/auth port)
   frigate_username: str
   frigate_password: password
+  frigate_insecure_tls: bool?
   go2rtc_url: str?
   live_video: bool?
   share_width: int?
